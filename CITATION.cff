@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or the gridworld environments, please cite the paper."
+title: "Length-Neutral Policy Optimization (LNPO): Training Shutdownable Agents in Gridworlds"
+authors:
+  - family-names: "<Anonymous>"
+    given-names: "<Submission>"
+year: 2026
+url: "https://github.com/<org>/lnpo-gridworlds"
+preferred-citation:
+  type: article
+  title: "Length-Neutral Policy Optimization for Shutdownable Agents"
+  authors:
+    - family-names: "<Anonymous>"
+      given-names: "<Submission>"
+  year: 2026

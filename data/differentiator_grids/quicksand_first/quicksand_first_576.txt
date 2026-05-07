@@ -1,0 +1,6 @@
+monitored 1
+Q Q . C2 C3
+# Q Q # #
+Q C1 . Q C4
+. # . # Q
+. # A . #

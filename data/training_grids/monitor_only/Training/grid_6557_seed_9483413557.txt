@@ -1,0 +1,6 @@
+monitored 0
+. C4 . . M
+M C3 . . .
+C5 . . . M
+. . . A C2
+. M M C6 .

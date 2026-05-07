@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Training artifacts (do not commit; regenerate from seed)
+runs/
+checkpoints/
+*.pt
+wandb/
+
+# SLURM output
+*.out
+*.err
+slurm-*.out
+
+# Local overrides
+*.npz
+
+# Misc
+.cache/
+.pytest_cache/
